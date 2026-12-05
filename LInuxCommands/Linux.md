@@ -16,4 +16,199 @@ gives the manual
  su /su zsh - sudo user 
  su username normal 
  sudo
- 
+ touch used to create a file
+ ```bash
+ Last login: Sat Dec  5 22:47:21 on ttys002
+
+rajkutty@MacBookAir ~ % sudo useradd raj
+
+Password:
+
+sudo: useradd: command not found
+
+rajkutty@MacBookAir ~ % sudo raj 
+
+sudo: raj: command not found
+
+rajkutty@MacBookAir ~ % sudo adduser
+
+sudo: adduser: command not found
+
+rajkutty@MacBookAir ~ % sudo user
+
+sudo: user: command not found
+
+rajkutty@MacBookAir ~ % sudo useradd raj
+
+sudo: useradd: command not found
+
+rajkutty@MacBookAir ~ % clear
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+rajkutty@MacBookAir ~ % cd documents
+
+rajkutty@MacBookAir documents % sudo touch abc.txt
+
+rajkutty@MacBookAir documents % ls
+
+abc.txt
+
+AI_Cryptography_MCP_Server_Obsidian_Notes.md
+
+Codex
+
+Design_Patterns_Java_SpringBoot_Obsidian.md
+
+DesignPattern
+
+DSC_0028--- copy.JPG
+
+Dynamic Programing
+
+equipment_quotation_single_page.xlsx
+
+H
+
+hello world.txt
+
+hello.txt
+
+JARVIS_Patent_Oriented_Obsidian_Notes.md
+
+Java Cryptography
+
+kr.html
+
+LangChain
+
+Loan DO
+
+Ma.class
+
+Ma.java
+
+Main.java
+
+mcp
+
+Monday.pdf
+
+nodejs
+
+Notes
+
+Passwords.kdbx
+
+Patterns
+
+PHOTO.jpeg
+
+Rajadurai_Achievements_Modern_Theme_With_Photo.pdf
+
+Rajadurai_Achievements_Modern_Theme_With_Photo.pptx
+
+Rajadurai_photo.jpeg
+
+Rajadurai_Resume_Updated.pdf
+
+Rajadurai.jpeg
+
+Saturday.pdf
+
+stock
+
+xyz.json
+
+Zoom
+
+rajkutty@MacBookAir documents 
+```
