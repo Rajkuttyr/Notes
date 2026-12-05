@@ -211,4 +211,9 @@ Zoom
 rajkutty@MacBookAir documents
 
 sudo vi abc.txt
-esc :
+esc :wq save and exit
+
+cat - used to display the contents of the file
+
+cat -n add line numbers
+cat -
