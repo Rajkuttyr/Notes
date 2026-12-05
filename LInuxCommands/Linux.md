@@ -17,7 +17,7 @@ gives the manual
  su username normal 
  sudo
  touch used to create a file
- ```bash
+```bash
  Last login: Sat Dec  5 22:47:21 on ttys002
 
 rajkutty@MacBookAir ~ % sudo useradd raj
@@ -43,7 +43,6 @@ rajkutty@MacBookAir ~ % sudo useradd raj
 sudo: useradd: command not found
 
 rajkutty@MacBookAir ~ % clear
-
   
 
   
@@ -131,8 +130,7 @@ rajkutty@MacBookAir ~ % clear
   
 
   
-
-  
+```
 
 rajkutty@MacBookAir ~ % cd documents
 
@@ -210,5 +208,7 @@ xyz.json
 
 Zoom
 
-rajkutty@MacBookAir documents 
-```
+rajkutty@MacBookAir documents
+
+sudo vi abc.txt
+esc :
