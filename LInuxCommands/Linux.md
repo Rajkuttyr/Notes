@@ -13,4 +13,7 @@ gives the manual
  cd - change directory
  echo - print the wokd i terminal
  whoami
+ su /su zsh - sudo user 
+ su username normal 
+ sudo
  
