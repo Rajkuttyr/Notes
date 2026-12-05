@@ -220,3 +220,7 @@ cp - copy file or a directory
 mv - move the file or directory to another and remove from the source
 
 rm flag filename
+rm - remove
+
+rm  -r contents of the directory
+rm -rp parent and the content
