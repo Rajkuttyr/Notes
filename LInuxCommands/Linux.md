@@ -9,4 +9,8 @@ pwd cp chmod Isof id head
 man - manual 
 man ls
 gives the manual 
- pwd - current 
+ pwd - current woring directory
+ cd - change directory
+ echo - print the wokd i terminal
+ whoami
+ 
