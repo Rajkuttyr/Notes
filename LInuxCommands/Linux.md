@@ -216,4 +216,7 @@ esc :wq save and exit
 cat - used to display the contents of the file
 
 cat -n add line numbers
-cat -
+cp - copy file or a directory
+mv - move the file or directory to another and remove from the source
+
+rm flag filename
