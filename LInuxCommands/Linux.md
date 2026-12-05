@@ -224,3 +224,7 @@ rm - remove
 
 rm  -r contents of the directory
 rm -rp parent and the content
+
+rm -d removes dirctory 
+rm -i ask permission
+rm  -f force witout confirmation
