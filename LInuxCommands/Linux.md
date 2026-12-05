@@ -232,3 +232,4 @@ rmdir - removes directory
 rmdir -f 
 grep - find the word in the file simillar to cmd+f
 sort filename - sort the filename automaticaly
+chown 
