@@ -244,4 +244,8 @@ chmod- acces permission of the file
 4 - read
 7-read write execute
 
+lsof - list of open file
+id - used to find the user id and groups assosciated with the user
+id flag username
+
 
