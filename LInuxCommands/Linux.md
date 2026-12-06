@@ -251,4 +251,3 @@ tar is used to zip and unzip the tar file
 tar -cvf filename dest
 rar -xvf filename 
 
-
