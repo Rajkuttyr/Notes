@@ -236,3 +236,12 @@ chown -permission what the user can do
 read permission - read the directorieds
 write - write permisiion
 execute permission - executes the file
+
+chmod- acces permission of the file
+0 - no permision
+1- execute perm
+2- means  write 
+4 - read
+7-read write execute
+
+
