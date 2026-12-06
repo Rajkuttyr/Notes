@@ -247,5 +247,6 @@ chmod- acces permission of the file
 lsof - list of open file
 id - used to find the user id and groups assosciated with the user
 id flag username
+tar is used to zip and unzip the tar file
 
 
