@@ -232,4 +232,7 @@ rmdir - removes directory
 rmdir -f 
 grep - find the word in the file simillar to cmd+f
 sort filename - sort the filename automaticaly
-chown 
+chown -permission what the user can do 
+read permission - read the directorieds
+write - write permisiion
+execute permission - executes the file
